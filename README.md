@@ -45,10 +45,11 @@ Two CSV files in [`data/`](data/), daily values with the columns `date`,
 | `DailyClimateTrain.csv` | 1,462 | 2013-01-01 to 2017-01-01 |
 | `DailyClimateTest.csv` | 114 | 2017-01-01 to 2017-04-24 |
 
-The 2024 repository did not record where the files came from. Their columns,
-date range and row counts match the public Kaggle dataset
+The files come from the public Kaggle dataset
 [Daily Climate time series data](https://www.kaggle.com/datasets/sumanthvrao/daily-climate-time-series-data)
-(Delhi, India). The files were not compared byte for byte with the Kaggle copy.
+(Delhi, India; licence CC0: Public Domain). The 2024 repository did not record this; it was
+checked in December 2026: both files are byte for byte identical to the Kaggle files
+`DailyDelhiClimateTrain.csv` and `DailyDelhiClimateTest.csv`, only renamed.
 
 Two things to know about the data:
 
